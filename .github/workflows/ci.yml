@@ -23,7 +23,7 @@ jobs:
         working-directory: energy-ui
     steps:
       - uses: actions/checkout@f548e57e544e1ff5a4c46bf1e1b8685f8e4a348a # v4
-      - uses: actions/setup-node@7f84f1d52d0c56afb45c62fee31a93b843cea4d6 # v4
+      - uses: actions/setup-node@c51defed3c66206641406608e98ae1bd1e8d327f # v4
         with:
           node-version: 22
           cache: npm
